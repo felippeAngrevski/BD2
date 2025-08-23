@@ -168,3 +168,5 @@ C:\Users\427985\Desktop\bd2\Atividades\Imobiliaria\Imobiliaria\obj\Debug\net8.0\
 C:\Users\427985\Desktop\bd2\Atividades\Imobiliaria\Imobiliaria\obj\Debug\net8.0\Imobiliaria.pdb
 C:\Users\427985\Desktop\bd2\Atividades\Imobiliaria\Imobiliaria\obj\Debug\net8.0\Imobiliaria.genruntimeconfig.cache
 C:\Users\427985\Desktop\bd2\Atividades\Imobiliaria\Imobiliaria\obj\Debug\net8.0\ref\Imobiliaria.dll
+C:\Users\427985\Desktop\bd2\Atividades\Imobiliaria\Imobiliaria\obj\Debug\net8.0\Imobiliaria.sourcelink.json
+C:\Users\427985\Desktop\bd2\Atividades\Imobiliaria\Imobiliaria\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

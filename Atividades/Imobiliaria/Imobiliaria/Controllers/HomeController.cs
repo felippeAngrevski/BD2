@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using Imobiliaria.Data;
 using Imobiliaria.Models;
 using Microsoft.AspNetCore.Mvc;
 
@@ -7,16 +8,16 @@ namespace Imobiliaria.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
+        private readonly ImobiContext _context;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(ILogger<HomeController> logger, ImobiContext context)
         {
             _logger = logger;
+            _context = context;
         }
 
-        public IActionResult Index()
-        {
-            return View();
-        }
+        public IActionResult Index() => View(_context.Residentes.ToList());
+        
 
         public IActionResult Privacy()
         {

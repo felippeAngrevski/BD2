@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Imobiliaria")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8081ecf230d1bf46360cf619b5dba6ead53b9f13")]
 [assembly: System.Reflection.AssemblyProductAttribute("Imobiliaria")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Imobiliaria")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

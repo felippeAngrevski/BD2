@@ -1,8 +1,35 @@
-﻿@{
+﻿@model ICollection<Imobiliaria.Models.Residente>
+
+@{
     ViewData["Title"] = "Home Page";
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">@Model.Count residentes.</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nome</th>
+                <th>Data de hopedagem</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var r in Model)
+            {
+                <tr>
+                    <td>@r.ResidenteID</td>
+                    <td>@r.Nome</td>
+                    <td>@r.EnrollmentDate.ToShortDateString()</td>
+
+
+                </tr>
+            }
+            
+           
+        </tbody>
+    </table>
+    
 </div>

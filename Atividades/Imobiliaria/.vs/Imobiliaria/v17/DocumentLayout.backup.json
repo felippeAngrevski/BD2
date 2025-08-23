@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\models\\residente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\models\\residente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\data\\imobicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\data\\imobicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -11,20 +31,8 @@
       "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\data\\imobicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\data\\imobicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\models\\resisdenteimovel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\models\\resisdenteimovel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\models\\residente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|solutionrelative:imobiliaria\\models\\residente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{44FD7597-6206-42DC-977D-2B4E26571473}|Imobiliaria\\Imobiliaria.csproj|c:\\users\\427985\\desktop\\bd2\\atividades\\imobiliaria\\imobiliaria\\models\\imovel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,11 +46,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Imobiliaria\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Imobiliaria\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T00:15:44.63Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Imobiliaria\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Imobiliaria\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T00:13:53.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\appsettings.json",
               "RelativeDocumentMoniker": "Imobiliaria\\appsettings.json",
@@ -55,13 +93,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Program.cs",
               "RelativeDocumentMoniker": "Imobiliaria\\Program.cs",
               "ToolTip": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Program.cs",
               "RelativeToolTip": "Imobiliaria\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAABGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-16T01:03:10.719Z",
               "EditorCaption": ""
@@ -74,27 +112,27 @@
               "RelativeDocumentMoniker": "Imobiliaria\\Data\\DbInitializer.cs",
               "ToolTip": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Data\\DbInitializer.cs",
               "RelativeToolTip": "Imobiliaria\\Data\\DbInitializer.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAwAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-16T00:58:37.488Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "ImobiContext.cs",
               "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Data\\ImobiContext.cs",
               "RelativeDocumentMoniker": "Imobiliaria\\Data\\ImobiContext.cs",
               "ToolTip": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Data\\ImobiContext.cs",
               "RelativeToolTip": "Imobiliaria\\Data\\ImobiContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-16T00:57:49.224Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "ResisdenteImovel.cs",
               "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Models\\ResisdenteImovel.cs",
               "RelativeDocumentMoniker": "Imobiliaria\\Models\\ResisdenteImovel.cs",
@@ -107,20 +145,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "Residente.cs",
               "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Models\\Residente.cs",
               "RelativeDocumentMoniker": "Imobiliaria\\Models\\Residente.cs",
               "ToolTip": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Models\\Residente.cs",
               "RelativeToolTip": "Imobiliaria\\Models\\Residente.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-16T00:39:23.803Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "Imovel.cs",
               "DocumentMoniker": "C:\\Users\\427985\\Desktop\\bd2\\Atividades\\Imobiliaria\\Imobiliaria\\Models\\Imovel.cs",
               "RelativeDocumentMoniker": "Imobiliaria\\Models\\Imovel.cs",
